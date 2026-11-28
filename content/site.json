@@ -1,0 +1,605 @@
+{
+  "name": "Sridhar Lab",
+  "source_url": "https://www.vivekhsridhar.com",
+  "github": "https://github.com/vivekhsridhar",
+  "email": "vivekhsridhar@gmail.com",
+  "copyright": "Copyright © 2021 Vivek Hari Sridhar. All rights reserved.",
+  "logo": "assets/lab-logo-4e5532d0.webp",
+  "home_image": "assets/blackbuck-home-45c34aab.webp",
+  "home": [
+    {
+      "type": "text",
+      "html": "<h3><span>Spatiotemporal computation in biology</span></h3>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><span><strong>decision-making  |  movement ecology |  navigation  |  collective behavior  |  complex systems</strong></span></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h3>“In mere time, all things follow one another, and in mere space, all things are side by side; it is accordingly only by the combination of time and space that the representation of coexistence arises.” </h3><h4>— Arthur Schopenhauer</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    }
+  ],
+  "team": [
+    {
+      "type": "text",
+      "html": "<h1>Team</h1>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Joining Us</h3>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>Prospective Graduate Students</h4><p>I accept PhD students through the <a target=\"_blank\" href=\"https://www.biology.washington.edu/programs/graduate\" rel=\"noopener noreferrer\"><u>UW Department of Biology Graduate Program</u></a>. Please note that our program does not offer Masters degrees. While researchers in our lab care about the conservational implications of our work and the impacts of anthropogenic change on animal behaviour, we are fundamentally interested in understanding the role of social interactions in shaping biological processes across scales—from the emergence of individual decisions to the evolution of social complexity. I look for graduate students who are self-driven, value curiosity, creativity, and diverse perspectives, and are willing team-players. Majority of our work is computational, so students should have strong quantitative and writing skills. The lab welcomes students from diverse backgrounds and is committed to promoting diversity, equity, and inclusion in our work.</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Current members</h3>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>Vivek Hari Sridhar, PI</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/abd6c4ab-e86f-4c01-995e-71af6a0357bb-decade45.webp",
+      "alt": "",
+      "caption": "",
+      "href": ""
+    },
+    {
+      "type": "text",
+      "html": "<p>Vivek is an Assistant Professor at the <a href=\"https://www.biology.washington.edu/people/profile/vivek-hari-sridhar\" target=\"_blank\" rel=\"noopener noreferrer\">University of Washington</a> and an guest researcher at the <a href=\"https://www.ab.mpg.de/person/98167/2736\" target=\"_blank\" rel=\"noopener noreferrer\">Max Planck Institute of Animal Behavior</a>. His research explores the fundamental principles underlying spatiotemporal computation in biology, with a particular focus on the mechanisms driving animal movement, and decision-making. As a mixed-media artist and alumnus of the <a href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\" target=\"_blank\" rel=\"noopener noreferrer\">»Field Trip«</a> residency in <a href=\"https://www.akademie-solitude.de/en/person/vivek-hari-sridhar/\" target=\"_blank\" rel=\"noopener noreferrer\">Akademie Schloss Solitude</a>, he also collaborates with artists to offer distinct perspectives on science and the natural world.</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>Jimjohn (Jj) Milan, PhD student</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/uw-profile-photo-crop-ac09353e.webp",
+      "alt": "",
+      "caption": "",
+      "href": ""
+    },
+    {
+      "type": "text",
+      "html": "<p>Jj is a PhD student in the Department of Biology at the University of Washington. His research explores how animal collectives process and respond to information in natural environments, with a focus on the behavioral dynamics of marine fish schools. He is particularly interested in understanding how individuals balance social and environmental cues when making decisions under threat.</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>Jonathan Grothe, Research Assistant</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/img-7619-7b6eb128.webp",
+      "alt": "",
+      "caption": "",
+      "href": ""
+    },
+    {
+      "type": "text",
+      "html": "<p>Jonathan is a Masters of Data Science student at the University of Washington. His research focuses on modeling animal decision making in different environments. He is interested in creating models that can be used to describe a variety of naturally occurring situations.</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Past members</h3>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/img-8983-ad0f400f.webp",
+      "alt": "",
+      "caption": "",
+      "href": "mailto:xiong.yirong.xyr@gmail.com?subject=Working%20in%20the%20Sridhar%20Lab"
+    },
+    {
+      "type": "text",
+      "html": "<p><a href=\"mailto:xiong.yirong.xyr@gmail.com?subject=Working%20in%20the%20Sridhar%20Lab\" target=\"_blank\" rel=\"noopener noreferrer\">Yirong Xiong (PhD at Johns Hopkins)</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/photo-2023-05-06-15-29-55-21fd419e.webp",
+      "alt": "",
+      "caption": "",
+      "href": "https://www.linkedin.com/in/yang-j/"
+    },
+    {
+      "type": "text",
+      "html": "<p><a href=\"https://www.linkedin.com/in/yang-j/\" target=\"_blank\" rel=\"noopener noreferrer\">Jonathan Yang (AI engineer at Everest Systems)</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/picture-161a480f.webp",
+      "alt": "",
+      "caption": "",
+      "href": "mailto:2411srao@gmail.com?subject=Working%20in%20the%20Sridhar%20Lab"
+    },
+    {
+      "type": "text",
+      "html": "<p><a href=\"mailto:2411srao@gmail.com?subject=Working%20in%20the%20Sridhar%20Lab\" target=\"_blank\" rel=\"noopener noreferrer\">Sakshi Rao Palimar (Masters at Vrije University, Amsterdam)</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/1688636785401-88e8508d.webp",
+      "alt": "",
+      "caption": "",
+      "href": "mailto:r.pallagatti@princeton.edu?"
+    },
+    {
+      "type": "text",
+      "html": "<p><a href=\"mailto:r.pallagatti@princeton.edu?\" target=\"_blank\" rel=\"noopener noreferrer\">Ruthvik Pallagatti (PhD at Princeton University)</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "image",
+      "src": "assets/bianca-schell-a136d1d9.webp",
+      "alt": "",
+      "caption": "",
+      "href": "https://www.linkedin.com/in/bianca-schell-5177932b2/?originalSubdomain=de"
+    },
+    {
+      "type": "text",
+      "html": "<p><a href=\"https://www.linkedin.com/in/bianca-schell-5177932b2/?originalSubdomain=de\" target=\"_blank\" rel=\"noopener noreferrer\">Bianca Schell (PhD at TU Darmstadt)</a> </p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    }
+  ],
+  "research": [
+    {
+      "type": "text",
+      "html": "<h1>Research</h1><p>From individual decisions to collective behavior, our research uncovers the principles of spatiotemporal computation in animal groups, linking behavior to ecology and evolution.</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p>Biological systems—from cells to societies—are hierarchically organized, which suggests there are multiple natural scales at which these systems should be studied. Across disciplines (e.g. neurobiology, genetics, evolutionary biology), biologists often focus on isolating a single scale and understanding the patterns observed at this level of the hierarchy. The Sridhar Lab, housed in the <a href=\"https://www.biology.washington.edu/\" target=\"_blank\" rel=\"noopener noreferrer\">Department of Biology at University of Washington</a>, focuses on integrating insights across organismal and organizational boundaries. We do this by employing a complex systems approach to the study of animal behavior, drawing links across three scales of biological organization—from neural ensembles to individual decisions, and from individual decisions to collective behavior. Along the way, we also contribute to new methodological innovations that aid in collection of high-resolution animal behavior data.</p><h4>From neural ensembles to individual decisions: The evolutionary ecology of animal decision-making</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "video",
+      "src": "assets/video-dbc87b91-ff12-4cc3-8154-03afd0991e5e.mp4",
+      "original": "https://video.squarespace-cdn.com/content/v1/5fcfec5c5584bf55b92f5164/dbc87b91-ff12-4cc3-8154-03afd0991e5e/playlist.m3u8",
+      "duration": 31.3313,
+      "poster": "assets/video-dbc87b91-ff12-4cc3-8154-03afd0991e5e.webp"
+    },
+    {
+      "type": "text",
+      "html": "<p><span><strong>Video 1:</strong> Leks are mating aggregations where males establish clustered territories that females visit to choose mates. In blackbuck, males (black) mark their territories with dung (circles). This video shows females (brown) clustered around a single territory, leading to a skew in male mating success. This behavior exemplifies decision-making on the move.</span></p><p>Animals make decisions on the go—whether choosing between food sources, selecting sleeping refuges, or deciding with whom to associate. While most studies of animal decision-making focus on outcomes or the time taken to decide, they often overlook the real-time movements animals make during the process. By integrating the recursive feedback between movement and animals’ internal representations of space and options, we  uncover how the brain performs spatiotemporal computations to optimize resource acquisition, survival, and reproduction.</p><p><strong>Relevant Publications:</strong></p><p><a href=\"https://royalsocietypublishing.org/doi/full/10.1098/rstb.2022.0062\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Sridhar, V.H.</strong>, Davidson, J.D., Twomey, C.R., Sosna, M.M., Nagy, M. &amp; Couzin, I.D., 2023. Inferring social influence in animal groups across multiple timescales. <em>Philosophical Transactions of the Royal Society B</em>, <em>378</em>(1874), p.20220062.</a></p><p><a href=\"https://www.pnas.org/doi/abs/10.1073/pnas.2102157118\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Sridhar, V.H.</strong>, Li, L., Gorbonos, D., Nagy, M., Schell, B.R., Sorochkin, T., Gov, N.S. &amp; Couzin, I.D., 2021. The geometry of decision-making in individuals and collectives. <em>Proceedings of the National Academy of Sciences</em>, <em>118</em>(50), p.e2102157118.</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>From individual decisions to collective behavior: Group composition, social influence, and functioning of single- and mixed-species groups</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "video",
+      "src": "assets/video-e4370a13-5b83-4925-847b-5a6b7cc48b37.mp4",
+      "original": "https://video.squarespace-cdn.com/content/v1/5fcfec5c5584bf55b92f5164/e4370a13-5b83-4925-847b-5a6b7cc48b37/playlist.m3u8",
+      "duration": 45.96,
+      "poster": "assets/video-e4370a13-5b83-4925-847b-5a6b7cc48b37.webp"
+    },
+    {
+      "type": "text",
+      "html": "<p><span><strong>Video 2:</strong> Partner regulation in octopus-fish hunting groups. This video is a compilation of the octopus punching various fish species, often in response to reduced movement of the hunting party (Video Credit: Eduardo Sampaio).</span></p><p>Collective behavior emerges from the network of interactions among individual components, driving coordinated functioning across various scales, from physical to social systems. In single- and mixed-species groups, heterogeneity—shaped by genetic, physiological, and informational differences—plays a crucial role in explaining the functional complexity of animal collectives. Our research investigates how inter-individual differences contribute to the emergence of group structure, leadership, movement dynamics, and foraging success, with a focus on how these processes unfold across different ecological contexts.</p><p><strong>Relevant Publications:</strong></p><p><a href=\"https://www.nature.com/articles/s41559-024-02525-2\" target=\"_blank\" rel=\"noopener noreferrer\">Sampaio, E., <strong>Sridhar, V.H.</strong>, Francisco, F.A., Nagy, M., Sacchi, A., Strandburg-Peshkin, A., Nührenberg, P., Rosa, R., Couzin, I.D. and Gingins, S., 2024. Multidimensional social influence drives leadership and composition-dependent success in octopus–fish hunting groups. <em>Nature Ecology &amp; Evolution</em>, pp.1-13.</a></p><p><a href=\"https://www.nature.com/articles/s41598-022-17259-z\" target=\"_blank\" rel=\"noopener noreferrer\">Averly, B., <strong>Sridhar, V.H.</strong>, Demartsev, V., Gall, G., Manser, M. and Strandburg-Peshkin, A., 2022. Disentangling influence over group speed and direction reveals multiple patterns of influence in moving meerkat groups. <em>Scientific Reports</em>, <em>12</em>(1), p.13844.</a></p><p><a href=\"https://www.cell.com/current-biology/fulltext/S0960-9822(17)31013-8\" target=\"_blank\" rel=\"noopener noreferrer\">Jolles, J.W., Boogert, N.J., <strong>Sridhar, V.H.</strong>, Couzin, I.D. and Manica, A., 2017. Consistent individual differences drive collective behavior and group functioning of schooling fish. <em>Current Biology</em>, <em>27</em>(18), pp.2862-2868.</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>Methodological innovations: High-resolution insights into animal behavior</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "video",
+      "src": "assets/video-cc684dae-a2c9-4fe7-8aee-37da2c38926b.mp4",
+      "original": "https://video.squarespace-cdn.com/content/v1/5fcfec5c5584bf55b92f5164/cc684dae-a2c9-4fe7-8aee-37da2c38926b/playlist.m3u8",
+      "duration": 27.77775,
+      "poster": "assets/video-cc684dae-a2c9-4fe7-8aee-37da2c38926b.webp"
+    },
+    {
+      "type": "text",
+      "html": "<p><span><strong>Video 3:</strong> A looming stimulus, a rapidly expanding black disk mimicking the shadow of an approaching predator, triggers innate escape responses in many visual animals. In this video, our custom-designed underwater system delivers the stimulus to study the escape behavior of damselfish in the Red Sea (Video credit: Simon Gingins).</span></p><p>Advances in methodology and computation are driving breakthroughs in our understanding of animal behavior. Cutting-edge tools, such as automated tracking, computational reconstruction of body postures and sensory fields, and immersive virtual reality systems for animals, allow us to study interactions in natural collectives with unprecedented precision. These innovations, combined with sophisticated computational and mathematical approaches, help us unravel the mechanisms underlying individual decisions and social interactions to make sense of the vast, multi-scale datasets that shape our understanding of behavior.</p><p><strong>Relevant Publications:</strong></p><p><a href=\"https://neurips.cc/virtual/2024/poster/97563\" target=\"_blank\" rel=\"noopener noreferrer\">Naik, H., Yang, J., Das, D., Crofoot, M.C., Rathore, A. &amp; <strong>Sridhar, V.H.</strong>, 2024. BuckTales: A multi-UAV dataset for multi-object tracking and re-identification of wild antelopes. <em>NeurIPS</em>.</a></p><p><a href=\"https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13166\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Sridhar, V.H.</strong>, Roche, D.G. &amp; Gingins, S., 2019. Tracktor: image‐based automated tracking of animal movement and behaviour. <em>Methods in Ecology and Evolution</em>, <em>10</em>(6), pp.815-820.</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    }
+  ],
+  "publications": [
+    {
+      "type": "text",
+      "html": "<h1>Publications</h1><p><a href=\"https://scholar.google.com/citations?hl=en&amp;user=Lw6qdu8AAAAJ\">Google Scholar</a></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>15. Spatial encounter structure shapes the distribution of mating success in lekking systems (in review)</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p>Akanksha Singh, Kavita Isvaran, <strong>Vivek H. Sridhar</strong>, Vishwesha Guttal &amp; Akanksha Rathore</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>14. Predation on a porcupinefish (<em>Diodon sp.</em>) by a magnificent frigatebird (<em>Fregata magnificens</em>) (in review)</h4><p>Angela Albi, Jenna E. Kohles &amp; <strong>Vivek H. Sridhar</strong></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>13. TracktorLive: an integrated real-time object tracking and response system (in review)</h4><p>Pranav Minasandra*,  <strong>Vivek H. Sridhar*</strong>, Dominique G. Roche &amp; Isaac Planas-Sitjà</p><p>(*equal contribution)</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>12. An imaging primer for ecologists (in press)</h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Methods in Ecology and Evolution</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Fritz A. Francisco, Morgan Bennett-Smith, Angela Albi, Tristan Walter, Benjamin Koger &amp; <strong>Vivek H. Sridhar</strong></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>11. <a href=\"https://www.sciencedirect.com/science/article/pii/S0003347225000879\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Active interactions between animals and technology: biohybrid systems for animal behaviour research (2025)</strong></a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Animal Behaivour</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Marina Papadopoulou, Mary Ball, Palina Bartashevich, Alicia L.J. Burns, Violette Chiara, Molly A. Clark, Blair R. Costelloe, Marco Fele, Fiona French, Sabine Hauert, Mary-Katherine Heinrich, James E. Herbert-Read, Julianna Hoitt, Christos C. Ioannou, Tim Landgraf, Samuel R. Matchette, Giovanni Polverino, Daniel W.E. Sankey, Dawn Scott, <strong>Vivek H. Sridhar</strong>, Daniel Strömbom, Vito Trianni, Thang Vo-Doan &amp; Andrew J. King</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4><strong>10. </strong><a href=\"https://neurips.cc/virtual/2024/poster/97563\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>BuckTales: A multi-UAV dataset for multi-object tracking and re-identification of wild antelopes</strong> (2024)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>NeurIPS</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Hemal Naik, Junran Yang, Dipin Das, Margaret C. Crofoot, Akanksha Rathore &amp; <strong>Vivek H. Sridhar</strong></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4><strong>9. </strong><a href=\"https://www.nature.com/articles/s41559-024-02525-2\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Multidimensional leadership and </strong>composition-driven success in octopus-fish hunting groups (2024)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Nature Ecology &amp; Evolution</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Eduardo Sampaio, <strong>Vivek H. Sridhar</strong>, Fritz Fransisco, Máté Nagy, Ada Sacchi, Ariana Strandburg-Peshkin Paul Nührenberg, Rui Rosa, Iain D. Couzin*<strong> </strong>&amp;<strong> </strong>Simon Gingins*</p><p>(*equal contribution)</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4><strong>8. </strong><a href=\"https://royalsocietypublishing.org/doi/10.1098/rstb.2023.0188\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Mapping vocal interactions in space and time differentiates signal broadcast vs signal exchange in meerkat groups (2024)</strong></a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Philosophical Transactions of the Royal Society B</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Vlad Demartsev, Baptiste Averly, Lily Johnson-Ulrich, <strong>Vivek H. Sridhar</strong>, Leonardos Leonardos, Alexander Vining, Mara Thomas, Marta B. Manser &amp; Ariana Strandburg-Peshkin</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>7. <a href=\"https://elifesciences.org/articles/88028#:~:text=The%20goal%20of%20sensory%20ecology,et%20al.%2C%202017).\" target=\"_blank\" rel=\"noopener noreferrer\">Sensory collectives in natural systems (2023)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>eLife</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Hannah J. Williams*,  <strong>Vivek H. Sridhar*</strong>, Edward Hurme*, Gabriella E. C. Gall*, Natalia Borrego,  Genevieve E. Finerty, Iain D. Couzin,  C. Giovanni Galizia, Nathaniel J. Dominy, Hannah M. Rowland, Mark E. Hauber, James P. Higham, Ariana Strandburg-Peshkin, Amanda D. Melin</p><p>(*equal contribution)</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>6. <a href=\"https://doi.org/10.1098/rstb.2022.0062\" target=\"_blank\" rel=\"noopener noreferrer\">Inferring social influence in animal groups across multiple timescales (2023)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Philosophical Transactions of the Royal Society B</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p><strong>Vivek H. Sridhar</strong>, Jacob D. Davidson, Colin R. Twomey, Mathew M. G. Sosna, Máté Nagy* &amp; Iain D. Couzin*                     </p><p><span>(*equal contributors)</span></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>5. <a href=\"https://www.nature.com/articles/s41598-022-17259-z\" target=\"_blank\" rel=\"noopener noreferrer\">Disentangling influence over group speed and direction reveals multiple patterns of influence in moving meerkat groups (2022)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Scientific Reports</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Baptiste Averly, <strong>Vivek H. Sridhar</strong>, Vlad Demartsev, Gabriella Gall, Marta Manser* &amp; Ariana Strandburg-Peshkin*              </p><p><span>(*equal contributors)</span></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>4. <a href=\"https://www.pnas.org/content/118/50/e2102157118\" target=\"_blank\" rel=\"noopener noreferrer\">The geometry of decision-making in individuals and collectives (2021)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>PNAS</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p><strong>Vivek H. Sridhar</strong>, Liang Li, Dan Gorbonos, Máté Nagy, Bianca R. Schell, Timothy Sorochkin, Nir S. Gov &amp; Iain D. Couzin</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "youtube",
+      "id": "RvNp0HVrDL0",
+      "poster": "assets/screenshot-2026-10-21-at-12-09-22-12f3f543.webp"
+    },
+    {
+      "type": "text",
+      "html": "<h4>3. <a href=\"https://royalsocietypublishing.org/doi/10.1098/rsif.2021.0142\" target=\"_blank\" rel=\"noopener noreferrer\">Collective detection based on visual information in animal groups (2021)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Journal of the Royal Society Interface</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Jacob D. Davidson, Mathew M. G. Sosna, Colin R. Twomey, <strong>Vivek H. Sridhar</strong>, Simon P. Leblanc &amp; Iain D. Couzin</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<h4>2. <a href=\"https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13166\" target=\"_blank\" rel=\"noopener noreferrer\">Tracktor: Image-based automated tracking of animal movement and behaviour (2019)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Methods in Ecology and Evolution</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p><strong>Vivek H. Sridhar</strong>, Dominique G. Roche &amp; Simon Gingins</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "youtube",
+      "id": "wIpURDpFIIQ",
+      "poster": "assets/logo-20d128db.webp"
+    },
+    {
+      "type": "text",
+      "html": "<h4>1. <a href=\"https://www.cell.com/current-biology/fulltext/S0960-9822(17)31013-8\" target=\"_blank\" rel=\"noopener noreferrer\">Consistent individual differences drive collective behavior and group functioning in schooling fish﻿ (2017)</a></h4>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    },
+    {
+      "type": "text",
+      "html": "<p><em>Current Biology</em></p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-col-3 span-3 float float-right"
+    },
+    {
+      "type": "text",
+      "html": "<p>Jolle W. Jolles, Neeltje J. Boogert, <strong>Vivek H. Sridhar</strong>, Iain D. Couzin &amp; Andrea Manica</p>",
+      "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+    }
+  ],
+  "articles": [
+    {
+      "title": "MELA: A short film",
+      "slug": "mating-ecology-of-a-lek-breeding-antelope",
+      "date": "9/17/25",
+      "author": "Vivek Hari Sridhar",
+      "image": "assets/scicomm-mating-ecology-of-a-lek-breeding-antelope-1c6fe1df.webp",
+      "excerpt": "<p>MELA is a short documentary film about Project MELA (Mating Ecology of a Lek-breeding Antelope), an interdisciplinary research initiative supported by the Max Planck Institute of Animal Behavior and the Centre for the Advanced Study of Collective Behaviour at the University of Konstanz. Aimed at students and researchers, the film offers a behind-the-scenes look at how scientific knowledge is generated and shared—from formulating research questions to conducting fieldwork, combining state-of-the-art technology with traditional methods, engaging with local communities, and creating new avenues for communication by collaborating with artists.</p>",
+      "blocks": [
+        {
+          "type": "text",
+          "html": "<p>MELA is a short documentary film about Project MELA (Mating Ecology of a Lek-breeding Antelope), an interdisciplinary research initiative supported by the Max Planck Institute of Animal Behavior and the Centre for the Advanced Study of Collective Behaviour at the University of Konstanz. Aimed at students and researchers, the film offers a behind-the-scenes look at how scientific knowledge is generated and shared—from formulating research questions to conducting fieldwork, combining state-of-the-art technology with traditional methods, engaging with local communities, and creating new avenues for communication by collaborating with artists. </p><p>The documentary explores key questions in behavioral ecology, focusing on lekking behavior and the spectacular mating displays of blackbucks at one of the largest known mammalian leks. Beyond scientific inquiry, it highlights often-overlooked aspects of field research, including community interaction, capacity building, and science communication. Created for educational purposes, this film invites viewers to engage with the scientific process while reflecting on the broader impact of ecological research. </p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "type": "youtube",
+          "id": "5i4dX2l6Y-Y",
+          "poster": "assets/scicomm-mating-ecology-of-a-lek-breeding-antelope-1c6fe1df.webp",
+          "start": 14
+        },
+        {
+          "type": "text",
+          "html": "<p>This film is non-commercial. Footage of protected areas shown here may not be used without permission from the creators. </p><ul><li><p>Project Lead: Vivek Hari Sridhar, Akanksha Rathore, Hemal Naik </p></li><li><p>Funding agencies: Max Planck Institute of Animal Behavior, Center of the Advanced Study of Collective Behavior (CASCB), University of Konstanz </p></li><li><p>Video credits and production credits: Angela Albi, MELA team, Elisabeth Böker for videography, Nadja Geiger for creative storytelling and post production </p></li><li><p>Special thanks: Forest Dept. of Gujarat, Forest Dept. of Rajasthan, Umesh Bagotia</p></li></ul>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ]
+    },
+    {
+      "title": "How scientists are using AI to study blackbuck mating in the wild",
+      "slug": "mela-dataset",
+      "date": "12/19/24",
+      "author": "Sakshi Rao Palimar",
+      "image": "assets/scicomm-mela-dataset-7f00e8cb.webp",
+      "excerpt": "<p>In the grasslands of Tal Chhapar, Rajasthan, India, a herd of blackbucks, a species of antelopes, gather on the open ground under the scorching heat of the desert sun. Dark brown circles of varying sizes, made of dung, mark the ground. This is the territory marked by each male blackbuck on the mating ground called a lek. The male blackbucks swing their long winding horns back, stomp the ground and face off in short parallel walks. Those brave enough, clash their horns and engage in fierce fights kicking up dust around them. All this pomp and show is to win the hearts of the females watching from the periphery, in a unique mating ritual called lekking.</p>",
+      "blocks": [
+        {
+          "type": "text",
+          "html": "<p>In the grasslands of Tal Chhapar, Rajasthan, India, a herd of blackbucks, a species of antelopes, gather on the open ground under the scorching heat of the desert sun. Dark brown circles of varying sizes, made of dung, mark the ground. This is the territory marked by each male blackbuck on the mating ground called a lek. The male blackbucks swing their long winding horns back, stomp the ground and face off in short parallel walks. Those brave enough, clash their horns and engage in fierce fights kicking up dust around them. All this pomp and show is to win the hearts of the females watching from the periphery, in a unique mating ritual called lekking. Farther away, a team of scientists have an eagle’s perspective of the drama unfolding. They watch the show on their remote-controlled screens, with three drones capturing every movement of the blackbucks.</p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "type": "image",
+          "src": "assets/picture-1-b0642286.webp",
+          "alt": "",
+          "caption": "<p>An eagle’s perspective of the blackbuck lekking ground showing the territories, captured by a hovering drone.</p>\n        ",
+          "href": ""
+        },
+        {
+          "type": "text",
+          "html": "<p>Researchers at the <a href=\"https://www.ab.mpg.de/599716/sexual-selection-in-lekking-antelope\" target=\"_blank\" rel=\"noopener noreferrer\">Max Planck Institute of Animal Behavior</a>, and the <a href=\"https://www.exc.uni-konstanz.de/collective-behaviour/research/structure/c-computational-methods/mating-ecology-of-a-lek-breeding-antelope/\" target=\"_blank\" rel=\"noopener noreferrer\">Centre for the Advanced Study of Collective Behaviour</a>, Konstanz, Germany, set up the MELA project, Mating Ecology of Lek-breeding Antelope to better understand lekking. Three postdoctoral researchers—<a href=\"https://www.akanksharathore.in/\" target=\"_blank\" rel=\"noopener noreferrer\">Akanksha Rathore</a>, <a href=\"https://www.hemalnaik.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Hemal Naik</a> and Vivek Hari Sridhar—combine drones and artificial intelligence to track and study blackbucks like never before. Naik and Sridhar, shared insights on the groundbreaking technology driving their research, while their upcoming <a href=\"https://neurips.cc/virtual/2024/poster/97563\" target=\"_blank\" rel=\"noopener noreferrer\">dataset paper</a> reflects a great leap for interdisciplinary collaboration.  </p><p>Lekking is a rare and energy-intensive mating system, seen in less than two per cent of mammal species, with blackbucks being one of them. “Lekking is like speed dating”, says Naik. You can imagine a big room, which is the open lekking ground, with multiple tables, which are the different territories held by the males, and the females that check out each table until they decide on who the lucky one is – the catch here being that only a few males get lucky multiple times.</p><p><strong>Need for Innovation</strong></p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshot-2024-01-19-at-10-32-23-a7c62873.webp",
+          "alt": "",
+          "caption": "<p>A machine-learning algorithm tracks and identifies individual blackbuck across the lekking ground.</p>\n        ",
+          "href": ""
+        },
+        {
+          "type": "text",
+          "html": "<p>Studying animal behaviour in the wild has always been challenging. Traditional tools like <a href=\"https://www.jouav.com/blog/wildlife-drone.html\" target=\"_blank\" rel=\"noopener noreferrer\">radio-telemetry</a> may disrupt natural behaviours, stationary cameras have limited range, and manual observations can only focus on a few individuals at a time. A dynamic phenomenon like blackbuck lekking magnifies these limitations, where hundreds of individuals interact simultaneously on an open plain. Observing these interactions in a non-intrusive and comprehensive manner required an innovative solution. So, the scientists turned to drones and AI. </p><p>Naik says, “Drones are easy, simple to use and cost-effective” making it the best possible option at the time while also allowing for the collection of information-rich data. The researchers used three drones flying simultaneously at an altitude of 80m and captured the event on record in high resolution. They relay the drones to obtain continuous footage, which is later fed into machine-learning algorithms that track individual blackbucks frame-by-frame. Drones therefore allow the researchers to study all individuals simultaneously, capturing interactions across the entire lek.</p><p>Sridhar says, “One of the big advantages of using a tech like this is also that you can monitor all individuals simultaneously”. In manual observations, you can only focus on certain individuals in certain areas due to a human's limited mental bandwidth and attention. However, due to the nature and richness of this data, multiple people can work on different research questions simultaneously and over a longer time, thereby providing faster outcomes in the long run. </p><p><strong>Ideal Case Study </strong></p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "type": "image",
+          "src": "assets/vhs0050-da02f45b.webp",
+          "alt": "",
+          "caption": "<p>Head raised and horns swept back, a male blackbuck performs a courtship display on the lek.</p><p><em>Photographed by Vivek H. Sridhar</em></p>\n        ",
+          "href": ""
+        },
+        {
+          "type": "text",
+          "html": "<p>Project MELA finds blackbuck lekking to be an excellent case study for developing and testing new tracking algorithms due to its unique features and consistent annual recurrence in roughly the same location. “Blackbucks are nice to study lekking by using this technology because they poop”, says Sridhar. Unlike many birds that lek using acoustic displays, blackbucks mark their territories with visible dung piles, which serve as reliable landmark features for identifying individual territories. Additionally, their lekking occurs in a large open space with a relatively stable population in a specific area, making them readily available for consistent observation throughout the season. These conditions are ideal for developing and training a tracking algorithm. Once the team perfects these algorithms, they could apply them to study other lekking species or animal behaviours in a non-intrusive way. </p><p>Until now, most animal tracking algorithms have been <a href=\"https://www.nationalgeographic.com/animals/article/artificial-intelligence-counts-wild-animals\" target=\"_blank\" rel=\"noopener noreferrer\">developed using publicly available videos and photos</a> from platforms like YouTube. Naik and Sridhar say with the release of the dataset in December 2024, project MELA will mark a significant step forward in bridging the gap between biology and computer science. This dataset offers computer scientists a real-world challenge: tracking and reidentifying blackbucks across multiple drone footage. For biologists, it unlocks deeper insights into a rare and fascinating biological phenomenon. “It is the first and only dataset to study animal behaviour by tracking and reidentification using drones”, says Sridhar.</p><p><strong>Challenges</strong></p><p>Developing algorithms for wildlife tracking is not without hurdles. The algorithm currently struggles with reliably identifying individual animals, estimating their exact size, and distinguishing between similar-looking young males and adult females. “The best algorithm would be one that is trained on a larger dataset, but since a larger dataset does not yet exist, this marks an important step in that direction,” says Sridhar. Once a reliable algorithm for individually recognising animals, something comparable to facial recognition technology for humans, is developed, it could revolutionize not only the study of animal behaviour but also wildlife conservation and management. </p><p><strong>A Bold Future</strong></p><p>One of the most exciting aspects of this technology is its scalability. While the MELA project currently uses three drones, advanced algorithms could link footage across several drones, enabling researchers to monitor much larger areas. The limitations would then only be manpower and computational power. Blackbuck lekking served as the ideal testing ground for this tech, with implications extending far beyond; allowing scientists to track animal movements across vast landscapes, monitoring populations and aiding in conservation. </p><p>Interdisciplinary collaboration determines the success of this technology. Biologists offer behavioural expertise, while computer scientists refine algorithms to address real-world challenges. Project MELA hopes to inspire others to improve the technology, by releasing the dataset and expanding its capabilities and applications. Leveraging drones and AI opens doors to non-invasive, comprehensive studies of animal behaviour, potentially transforming wildlife field studies in Biology. It’s a bold vision, but one well within reach.</p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ]
+    },
+    {
+      "title": "Dispatches from the field",
+      "slug": "dispatches",
+      "date": "6/7/24",
+      "author": "Vivek Hari Sridhar",
+      "image": "assets/scicomm-dispatches-85a5a162.webp",
+      "excerpt": "<p>Biomes, such as forests, marine environments, grasslands and deserts are large geographic areas characterised by certain types of plants, animals, and climatic conditions. They are defined by environmental factors such as temperature, precipitation, soil type, and vegetation and are home to species that are uniquely adapted to these conditions. In this edition of the exhibit <a target=\"_blank\" href=\"https://www.akademie-solitude.de/en/event/dispatches-from-the-field-at-kulturladen-konstanz-e-v/\" rel=\"noopener noreferrer\"><u>»Dispatches from the field«</u></a><a href=\"https://www.akademie-solitude.de/en/event/dispatches-from-the-field-at-kulturladen-konstanz-e-v/\"> scientist and artist Vivek</a> Hari Sridhar focuses on the often neglected grasslands biomes, highlighting their crucial role in India’s ecosystem.</p>",
+      "blocks": [
+        {
+          "type": "text",
+          "html": "<p>Biomes, such as forests, marine environments, grasslands and deserts are large geographic areas characterised by certain types of plants, animals, and climatic conditions. They are defined by environmental factors such as temperature, precipitation, soil type, and vegetation and are home to species that are uniquely adapted to these conditions. In this edition of the exhibit <a href=\"https://www.akademie-solitude.de/en/event/dispatches-from-the-field-at-kulturladen-konstanz-e-v/\" target=\"_blank\" rel=\"noopener noreferrer\">»Dispatches from the field«</a> scientist and artist Vivek Hari Sridhar focuses on the often neglected grasslands biomes, highlighting their crucial role in India’s ecosystem. Despite their significance, grasslands in India face conservation challenges due to historical misclassification and contemporary economic and policy issues. Sridhar collaborates with sound artist and composer Eduardo Noya Schreus to present an audiovisual exhibit featuring hand-printed photographs and a sonification of scientific data. The exhibit highlights the diverse species that inhabit these grasslands and translates some of their movements into music, offering a unique insight into the vitality and richness of this biome.</p><p>This event was part of the <a href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\" target=\"_blank\" rel=\"noopener noreferrer\">»Field Trip«</a>, a transdisciplinary residency program between Akademie Schloss Solitude and the Max Planck Institute of Animal Behavior.</p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "type": "video",
+          "src": "assets/video-20b6c03c-9763-4898-84f8-13495a24b7e5.mp4",
+          "original": "https://video.squarespace-cdn.com/content/v1/5fcfec5c5584bf55b92f5164/20b6c03c-9763-4898-84f8-13495a24b7e5/playlist.m3u8",
+          "duration": 214.948067,
+          "poster": "assets/video-20b6c03c-9763-4898-84f8-13495a24b7e5.webp"
+        }
+      ]
+    },
+    {
+      "title": "Living in the interstitium",
+      "slug": "interstitium",
+      "date": "12/1/23",
+      "author": "Vivek Hari Sridhar",
+      "image": "assets/scicomm-interstitium-1db13ada.webp",
+      "excerpt": "<p>The interstitium is a contiguous fluid-filled space that is part of our connective tissue, enclosing and connecting the blood vessels, nerve fibers, muscles, and various vital organs. Despite centuries of scientific inquiry into human anatomy, this organ – perhaps the largest in the human body – remained unknown up until recently. Vivek H. Sridhar, a postdoc scholar at the Max Planck Institute of Animal Behavior (MPI-AB) and fellow of the special residency program <a target=\"_blank\" href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\" rel=\"noopener noreferrer\"><u>»Field Trip«</u></a><a href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\">, a collabor</a>ation between the <em>art, science &amp; business program</em> of the Akademie Schloss Solitude and MPI-AB, was inspired by the interstitium as a connective entity. Based on this analogy, he invited artists from Akademie Schloss Solitude and fellow scientists from the Department for the Ecology of Animal Societies from MPI-AB in Konstanz for a panel discussion on working in the interstices of different disciplines.</p>",
+      "blocks": [
+        {
+          "type": "text",
+          "html": "<p>The interstitium is a contiguous fluid-filled space that is part of our connective tissue, enclosing and connecting the blood vessels, nerve fibers, muscles, and various vital organs. Despite centuries of scientific inquiry into human anatomy, this organ – perhaps the largest in the human body – remained unknown up until recently. Vivek H. Sridhar, a postdoc scholar at the Max Planck Institute of Animal Behavior (MPI-AB) and fellow of the special residency program <a href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\" target=\"_blank\" rel=\"noopener noreferrer\">»Field Trip«</a>, a collaboration between the <em>art, science &amp; business program</em> of the Akademie Schloss Solitude and MPI-AB, was inspired by the interstitium as a connective entity. Based on this analogy, he invited artists from Akademie Schloss Solitude and fellow scientists from the Department for the Ecology of Animal Societies from MPI-AB in Konstanz for a panel discussion on working in the interstices of different disciplines. Visit the page <a href=\"https://www.akademie-solitude.de/de/solitude-blog/living-in-the-interstitium-a-reflection-on-art-science-collaborations/\" target=\"_blank\" rel=\"noopener noreferrer\">»Living in the interstitium: a reflection on art-science collaborations«</a> to read an edit of the discussion.</p><p>This event was part of the <a href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\" target=\"_blank\" rel=\"noopener noreferrer\">»Field Trip«</a>, a transdisciplinary residency program between Akademie Schloss Solitude and the Max Planck Institute of Animal Behavior.</p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "type": "audio",
+          "src": "assets/living-in-the-interstitium.m4a",
+          "title": "Living in the interstitium: A reflection on art-science collaborations",
+          "author": "Vivek H. Sridhar, Meg C. Crofoot, Hemal Naik, Yiming Yang, Eduardo Noya Schreus",
+          "original": "https://static1.squarespace.com/static/5fcfec5c5584bf55b92f5164/t/675b53f9113e494a6d29f76a/1734038862807/23Winterfest_ASB_VIVEK_trimmed.m4a"
+        }
+      ]
+    },
+    {
+      "title": "Umwelt",
+      "slug": "umwelt",
+      "date": "7/28/23",
+      "author": "Vivek Hari Sridhar",
+      "image": "assets/scicomm-umwelt-088b62cd.webp",
+      "excerpt": "<p>Out of the heat and into the cool of a laboratory where sound and science are combined in new ways. The KULA Club in Konstanz became a test tube for musical experimentation for one evening. In <a target=\"_blank\" href=\"https://www.akademie-solitude.de/en/event/veranstaltungsabend-umwelt-im-kula-kulturladen-konstanz-e-v/\" rel=\"noopener noreferrer\"><u>»Umwelt«</u></a><a href=\"https://www.akademie-solitude.de/en/event/veranstaltungsabend-umwelt-im-kula-kulturladen-konstanz-e-v/\">, artist</a>s from Germany and India explored biophony, the sounds in nature collected as data by researchers of the Max Planck Institute of Animal Behavior in a remix of improvised, experimental music. The music experiment was accompanied by an exhibition that combined science, technology and art, followed by DJ sets and a party.</p>",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/vhs9224-6f386268.webp",
+          "alt": "",
+          "caption": "",
+          "href": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/vhs9217-671c54a2.webp",
+          "alt": "",
+          "caption": "",
+          "href": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/scicomm-umwelt-088b62cd.webp",
+          "alt": "",
+          "caption": "",
+          "href": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/vhs9179-enhanced-nr-3ff97a27.webp",
+          "alt": "",
+          "caption": "",
+          "href": ""
+        },
+        {
+          "type": "text",
+          "html": "<p>Out of the heat and into the cool of a laboratory where sound and science are combined in new ways. The KULA Club in Konstanz became a test tube for musical experimentation for one evening. In <a href=\"https://www.akademie-solitude.de/en/event/veranstaltungsabend-umwelt-im-kula-kulturladen-konstanz-e-v/\" target=\"_blank\" rel=\"noopener noreferrer\">»Umwelt«</a>, artists from Germany and India explored biophony, the sounds in nature collected as data by researchers of the Max Planck Institute of Animal Behavior in a remix of improvised, experimental music. The music experiment was accompanied by an exhibition that combined science, technology and art, followed by DJ sets and a party.</p><p>This event was part of the <a href=\"https://www.akademie-solitude.de/en/fellowship/fellowship-programs/namibia-fellowship-2/\" target=\"_blank\" rel=\"noopener noreferrer\">»Field Trip«</a>, a transdisciplinary residency program between Akademie Schloss Solitude and the Max Planck Institute of Animal Behavior.</p>",
+          "original_class": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ]
+    }
+  ]
+}

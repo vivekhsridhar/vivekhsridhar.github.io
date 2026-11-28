@@ -28,13 +28,14 @@ Visit `http://localhost:8000`. Re-run the build and refresh after editing.
 
 ## Publish with GitHub Pages
 
-The included GitHub Actions workflow builds and deploys every push to `main`.
+GitHub Pages serves the static files committed at the root of the `main` branch. After editing the source, regenerate the site and run the checks:
 
-1. In the repository, open **Settings → Pages**.
-2. Select **GitHub Actions** as the build and deployment source.
-3. Run **Build and deploy GitHub Pages** from the Actions tab, or push an edit to `main`.
+```bash
+python3 scripts/build.py
+python3 scripts/check.py
+```
 
-Relative links work both at `username.github.io` and under a project repository such as `username.github.io/sridhar-lab/`. The workflow sets canonical URLs and the sitemap from the configured Pages address.
+Copy the contents of `dist/` into the repository root, then commit and push the source and regenerated pages together. The `.nojekyll` file tells Pages to serve the generated files directly.
 
 No custom domain is configured by this project. To move the existing domain later, configure it in GitHub Pages and update the domain's DNS only once the new site is ready.
 
